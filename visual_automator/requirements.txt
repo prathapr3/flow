@@ -1,0 +1,6 @@
+pynput
+opencv-python
+pyautogui
+pillow
+numpy
+pygetwindow

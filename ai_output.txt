@@ -1,0 +1,10 @@
+mkdir visual_automator
+cd visual_automator
+touch main.py recorder.py player.py utils.py requirements.txt
+mkdir automation_assets
+
+pynput
+opencv-python
+pyautogui
+pillow
+
